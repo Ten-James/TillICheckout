@@ -1,0 +1,93 @@
+Tilman/Indiv. 
+
+Seek / ( Bool Indiv *) @tw. 
+
+
+
+Lastdec/(Int Real). 
+
+Pi/Real. 
+
+DruhaMocnina/(Int Int). 
+
+Eq/(Bool Indiv Indiv). 
+
+Karel/Indiv. 
+
+Think/(Bool Indiv Bool@tw)@tw. 
+
+Havel/Indiv. 
+
+Cr/Indiv. 
+
+President/(Indiv Indiv)@tw. 
+
+x,y,z->Real. 
+Sub/(* * * *).
+
+  
+
+
+x1->Int. 
+^2['Sub ''2 'x1 '['+ x1 '1]].
+ 
+
+w->World. 
+
+t->Time.
+
+['+ '5 '4.0].
+''[ '+ '5 '4 ]. 
+^2'[ '+ '5 '4 ]. 
+'^2'[ '+ '5 '4 ]. 
+
+[\w [\t ['Seek@wt 'Tilman '['Lastdec 'Pi]]]].  
+
+
+['- x1 '5].
+['ForAll [\x:Real['= x ['* x '1.0 ]]]].
+[\a:Int['* '5.5 a]].
+
+[[[\y:Int[\x:Int['+ y  x]]]'7]'7]. 
+[[\x:Int['- x  '5]]'8]. 
+ 
+[\y:Int['+ ['+ y y] ['+ y y]]]. 
+
+['DruhaMocnina '2]. 
+
+[\w:World [\t:Time ['Think@wt 'Karel [\w:World [\t:Time['Eq [\w:World[\t:Time['President@wt 'Cr]]]@wt 'Havel]]]]]]. 
+['Think@wt 'Karel [\w:World [\t:Time['Eq [\w:World[\t:Time['President@wt 'Cr]]]@wt 'Havel]]]]. 
+
+
+Cot/(Real Real).
+ 
+[[\x [\y ['Div y x] ]] ['Cot '5]]. 
+[\y['Div y ['Cot z]]]. 
+
+Trans/((Real Real)(Real Real)). 
+
+[['Trans [\x['Div '3.0 x]]]'0.0].  
+
+F/((Bool Bool)(Real Real)).
+A/Bool.
+Div/(Real Real Real).
+ 
+[['F [\x:Real['Div x '1.0]]]'A].
+
+FX/(Bool Bool).
+
+[[[\z:(Real Real) 'FX ] [\x:Real['Div x '1.0]]]'A].
+[[[\z:(Real Real)[\b:Bool 'FX] ] [\x:Real['Div x '1.0]]]'A].
+[[[\x [\y ['Div y x]]] '5.0] '3.0]
+
+Casty/((Bool (Bool Time))Time).
+Nemocny/(Bool Indiv)@tw.
+Zena/(Indiv Indiv)@tw.
+Katerina,Jindrich/Indiv.
+[\w:World[\t:Time ['Zena@wt 'Jindrich]]].
+[\w:World[\t:Time [\x:Indiv [['Casty t] [\t2:Time['Nemocny@wt2 x]]]]]].
+
+
+Test/(**).
+
+[['Test ['+ '1 x1]] '5].

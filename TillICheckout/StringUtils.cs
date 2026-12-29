@@ -40,6 +40,7 @@ public class StringUtils
 
         public void AddRow(string row)
         {
+            if (row.Length > Width) ResizeWidth(row.Length);
             Add(row.PadRight(Width));
         }
 
@@ -51,6 +52,12 @@ public class StringUtils
                 if (this[idx].Replace("|"," ").Trim().Length == 0)
                     break;
                 idx--;
+            }
+
+            if (idx < 0)
+            {
+                while (Height < to) Add(new string(' ', Width));
+                return;
             }
 
             while (Height < to)

@@ -1,0 +1,6 @@
+Karel/Indiv.
+Pocita/(Bool Indiv *)@tw.
+w->World.
+t->Time.
+
+[\w [\t ['Pocita@wt 'Karel '['= ['+ '1 '1] '2]]]].

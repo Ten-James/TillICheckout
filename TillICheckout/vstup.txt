@@ -1,0 +1,8 @@
+Karel/Indiv.
+Student/(Bool Indiv)@tw.
+w->World.
+t->Time.
+plus->(Int Int Int).
+
+[plus '1 '2].
+[\w [\t ['Student@wt 'Karel]]].
